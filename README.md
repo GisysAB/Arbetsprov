@@ -2,9 +2,8 @@
 
 ## Introduktion
 
-Detta dokument innehåller en arbetsuppgift som Gisys använder vid rekrytering av ny personal. När du slutfört uppgiften zippar du antingen ihop din lösning alternativt skickar 
-länken till ett GitHub repo till [rekrytering@gisys.se](mailto:rekrytering@gisys.se) alternativt svarar på mejlet som du har fått. Vi återkopplar
-så snart som möjligt för att bekräfta att vi mottagit din lösning. Kort därefter bokas ett uppföljningssamtal där vi går igenom din lösning och du får möjlighet att motivera designbeslut m.m.
+Detta dokument innehåller en arbetsuppgift som Gisys använder vid rekrytering av ny personal. När uppgiften är slutförd skickar du antingen en zip-fil med din lösning eller en länk till ett GitHub-repo till [rekrytering@gisys.se](mailto:rekrytering@gisys.se).
+Vi återkopplar så snart som möjligt för att bekräfta att vi mottagit din lösning. Kort därefter bokas ett uppföljningssamtal där vi går igenom din lösning och du får möjlighet att motivera designbeslut m.m.
 
 Arbetsprovet ska vara inskickat inom en vecka från utskickat datum eller enligt överenskommelse.
 
@@ -12,7 +11,22 @@ Arbetsprovet ska vara inskickat inom en vecka från utskickat datum eller enligt
 
 Du ska bygga en applikation som hämtar data från ett externt API och presentera på ett snyggt sätt.
 
-Lösa uppgiften med **Angular** eller **React** är meriterande.
+Krav:
+- Uppgiften måste lösas med **Angular** eller **React** (meta-ramverk som Nextjs, TanStack Start och Remix/React Router är okej) om inget annat anges.
+- Uppgiften måste lösas med **TypeScript**.
+
+Meriterande:
+- Använda **Tailwind** för styling.
+- Använda signaler (om Angular)
+- Använda hooks (om React)
+- Använda **Zod**
+
+Vi bedömer:
+- Kodstruktur och arkitektur
+- Typning och användning av TypeScript
+- Felhantering och robusthet (API:et som används kan vara instabil)
+- Läsbarhet och dokumentation
+- Resonemang kring designval (vid uppföljningssamtal)
 
 ## Vyer
 
