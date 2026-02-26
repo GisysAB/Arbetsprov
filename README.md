@@ -12,7 +12,8 @@ Arbetsprovet ska vara inskickat inom en vecka från utskickat datum eller enligt
 Du ska bygga en applikation som hämtar data från ett externt API och presentera på ett snyggt sätt.
 
 Krav:
-Uppgiften måste lösas med **Angular** eller **React** (meta-ramverk som Nextjs, TanStack Start och Remix/React Router är okej) samt **TypeScript** som språk.
+Uppgiften måste lösas med **Angular** eller **React** (meta-ramverk som Nextjs, TanStack Start och Remix/React Router är okej) om inget annat anges.
+Uppgiften måste lösas med **TypeScript**.
 
 Meriterande:
 Använda **Tailwind** för styling.
